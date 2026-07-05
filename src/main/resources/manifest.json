@@ -1,0 +1,14 @@
+{
+  "Group": "BuggyAl",
+  "Name": "HyTools",
+  "Version": "${pluginVersion}",
+  "ServerVersion": "^${hytaleVersion}",
+  "Authors": [
+    {
+      "Name": "BuggyAl"
+    }
+  ],
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "Main": "me.buggyal.hytools.HyTools"
+}
